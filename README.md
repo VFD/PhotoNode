@@ -29,6 +29,11 @@ I think I can keep the engine and change only the Nodes to do some other things.
 Like builds Nodes for retroprogrammers.
 
 
+### Why JavaScript ?
+
+Because you can execute it anywhere and I don't care about OS war...
+
+
 ## To Do
 
 * Debug
