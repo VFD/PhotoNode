@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en-US">
+	<head>
+		<meta charset="utf-8">
+		<title>Photo Nodes</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="css/styles.css">
+	</head>
+
+	<body>
+		<header id="toolbar">
+			<strong>Photo Nodes version alpha</strong>
+			<!-- Run mode: paused by default, see editor.js -->
+			<span id="run">
+				<button id="play-btn" type="button" title="Switch between paused (deferred) and live (real time)">Play</button>
+				<button id="once-btn" type="button" title="Evaluate the graph once, then stay paused">Play once</button>
+				<span id="mode">Paused</span>
+			</span>
+			<span id="project">
+				<button id="save-btn" type="button">Save</button>
+				<label title="Off by default: images may be confidential">
+					<input type="checkbox" id="embed-images"> Embed images
+				</label>
+				<button id="load-btn" type="button">Load</button>
+				<input type="file" id="load-input" accept=".json,application/json" hidden>
+				<!-- Removes every box and link (asks for confirmation), see editor.js -->
+				<button id="clear-btn" type="button" title="Remove every box and link">Clear</button>
+			</span>
+			<span id="message"></span>
+		</header>
+
+		<!-- Row below the toolbar: palette on the left, board on the right -->
+		<div id="main">
+			<aside id="sidebar">
+				<div id="palette"></div>
+			</aside>
+
+			<main id="board">
+				<!-- The world grows with the boxes; the board scrolls over it -->
+				<div id="world">
+					<svg id="links" xmlns="http://www.w3.org/2000/svg"></svg>
+				</div>
+			</main>
+		</div>
+
+		<footer>
+			<p class="warn">This is a work in progress. USE AT YOUR OWN RISK</p>
+		</footer>
+
+		<!-- Core: the order matters (registry, engine, then node types, editor last) -->
+		<script src="js/core/registry.js"></script>
+		<script src="js/core/engine.js"></script>
+		<!-- Common Core -->
+		<script src="js/core/pixels.js"></script>
+		<script src="js/core/convolution.js"></script>
+		<script src="js/core/colorspace.js"></script>
+		<script src="js/core/textdialog.js"></script>
+		<script src="js/core/exif.js"></script>
+
+		<!-- Project file: save.js first (it defines the file format), then load.js -->
+		<script src="js/core/save.js"></script>
+		<script src="js/core/load.js"></script>
+
+		<!-- Sources -->
+		<script src="js/nodes/sources/blank.js"></script>
+		<script src="js/nodes/sources/openImg.js"></script>
+		
+		<!-- Transforms -->
+		<script src="js/nodes/transforms/ascii-art.js"></script>
+		<script src="js/nodes/transforms/border.js"></script>
+		<script src="js/nodes/transforms/channels.js"></script>
+		<script src="js/nodes/transforms/crop.js"></script>
+		<script src="js/nodes/transforms/flip.js"></script>
+		<script src="js/nodes/transforms/mask.js"></script>
+		<script src="js/nodes/transforms/overlay.js"></script>
+		<script src="js/nodes/transforms/resize.js"></script>
+		<script src="js/nodes/transforms/rotate.js"></script>
+		<script src="js/nodes/transforms/textEdit.js"></script>
+		<script src="js/nodes/transforms/exifEdit.js"></script>
+
+		<!-- Filters -->
+		<script src="js/nodes/filters/basic.js"></script>
+		<script src="js/nodes/filters/brightness.js"></script>
+		<script src="js/nodes/filters/chromakey.js"></script>
+		<script src="js/nodes/filters/colorize-hsl.js"></script>
+		<script src="js/nodes/filters/colorize-hsv.js"></script>
+		<script src="js/nodes/filters/denoise.js"></script>
+		<script src="js/nodes/filters/edge.js"></script>
+		<script src="js/nodes/filters/emboss.js"></script>
+		<script src="js/nodes/filters/gaussian-blur.js"></script>
+		<script src="js/nodes/filters/gradient-map.js"></script>
+		<script src="js/nodes/filters/hsl.js"></script>
+		<script src="js/nodes/filters/hsv.js"></script>
+		<script src="js/nodes/filters/invert.js"></script>
+		<script src="js/nodes/filters/levels.js"></script>
+		<script src="js/nodes/filters/pixelate.js"></script>
+		<script src="js/nodes/filters/posterize.js"></script>
+		<script src="js/nodes/filters/sharpen.js"></script>
+		<script src="js/nodes/filters/threshold.js"></script>
+		<script src="js/nodes/filters/vignette.js"></script>
+
+		<!-- Math -->
+		<script src="js/nodes/maths/math.js"></script>
+		<script src="js/nodes/maths/logexp.js"></script>
+		<script src="js/nodes/maths/quadratic.js"></script>
+		<script src="js/nodes/maths/trigonometryDeg.js"></script>
+		<script src="js/nodes/maths/trigonometryRad.js"></script>
+
+		<!-- Inputs : output a value, no input -->
+		<script src="js/nodes/inputs/color.js"></script>
+		<script src="js/nodes/inputs/number.js"></script>
+		<script src="js/nodes/inputs/pi.js"></script>
+		<script src="js/nodes/inputs/constants.js"></script>
+		<script src="js/nodes/inputs/text.js"></script>
+
+		<!-- Outputs -->
+		<script src="js/nodes/outputs/export-img.js"></script>
+		<script src="js/nodes/outputs/export-text.js"></script>
+		<script src="js/nodes/outputs/view.js"></script>
+
+		<!-- Groups -->
+		<script src="js/groups/group-input.js"></script>
+		<script src="js/groups/group-output.js"></script>
+		<script src="js/groups/group.js"></script>
+
+		<!-- Editor -->
+		<script src="js/core/editor.js"></script>
+	</body>
+</html>
+<!-- [EOF] -->
