@@ -1,6 +1,6 @@
 # PhotoNode
 
-<div style="text-align: center;">
+<div align"center">
   <img src="img/UnderConstruction.png" alt="Under Construction" width="100">
 </div>
 
@@ -10,8 +10,8 @@ But you can apply it to anything
 
 ## Introduction
 
-This project is born because I found no softwre to do what I want.\
-Long time ago I work on the robts Nao and Pepper with Choregraph.
+This project is born because I found no softawre to do what I want.\
+Long time ago I work with the robots Nao and Pepper with Choregraph (python 2).
 
 I like the concept.
 
@@ -22,11 +22,11 @@ So IA help Me.
 
 ## Concept
 
-Each not do something so you can do what you want.\
+Each node do something so you can do what you want.\
 In first place my idea was for photography, but the concept can be extended.
 
 I think I can keep the engine and change only the Nodes to do some other things.\
-Like builds Nodes for retroprogramming.
+Like builds Nodes for retroprogrammers.
 
 
 ## To Do
