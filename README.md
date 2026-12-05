@@ -45,6 +45,7 @@ Because you can execute it anywhere and I don't care about OS war...
 * Compare Node (2 images)
 * "Load Image" add name output
 * Collapse/ uncollapse button for aside display Nodes
+* Keep image in Node when Node disconected
 
 
 
