@@ -1,6 +1,6 @@
 # PhotoNode
 
-<div align"center">
+<div align="center">
   <img src="img/UnderConstruction.png" alt="Under Construction" width="100">
 </div>
 
@@ -37,8 +37,15 @@ Because you can execute it anywhere and I don't care about OS war...
 ## To Do
 
 * Debug
-* Improve security (security by design)
+* Async play (Show completed node and go to the next one)
+* Play Node only if they change
+* Improve security (security by design, input filters)
 * Add a lot of nodes
+* Button View on all Transforms Nodes
+* Compare Node (2 images)
+* "Load Image" add name output
+* Collapse/ uncollapse button for aside display Nodes
+
 
 
 
